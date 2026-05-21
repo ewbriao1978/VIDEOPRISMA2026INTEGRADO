@@ -26,7 +26,11 @@ datasource db {
   provider = "mysql"
 }
 
-alario    Float
+model Funcionarios {
+  id         Int      @id @default(autoincrement())
+  nome       String
+  cargo      String
+  salario    Float
 
 }
 // create table Funcionarios (
